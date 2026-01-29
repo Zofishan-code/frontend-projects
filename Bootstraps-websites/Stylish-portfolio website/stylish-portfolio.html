@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylish Potololio</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="fontawesome/css/all.css">
+    <link rel="stylesheet" href="stylish-portfolio.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar  fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-end text-light " tabindex="-1" id="offcanvasNavbar"
+                    aria-labelledby="offcanvasNavbarLabel" style=" background: #1D809F ;width: 20%;">
+                    <div class="offcanvas-heade ">
+                        <h5 class="offcanvas-title fw-bold" id="offcanvasNavbarLabel">Start Bootstrap</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body ">
+                        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 ">
+                            <li class="nav-item ">
+                                <a class="nav-link active text-light" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-light" href="#">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-light" href="#">Services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-light" href="#">Portfolio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-light" href="#">Contact</a>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+    </header>
+    </nav>
+
+    <!-- Banner -->
+    <section class="banner">
+
+        <div id="carouselExampleDark" class="carousel carousel-dark slide">
+            <div class="carousel-inner">
+
+                <div class="carousel-item active img-fluid" data-bs-interval="10000">
+                    <img src="image/bg-masthead.jpg " class="d-block w-100" alt="..." style="    object-fit: cover;
+                    height: 520px;">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h1 class="h1 fw-bolder">Stylish Portfolio</h1>
+                        <p class="para fs-4 fw-bold fst-italic">A Free Bootstrap Theme by Start Bootstrap</p>
+                        <!-- <button> -->
+                        <a href="#" class="btn btn-lg my-4">Find Out More</a>
+                        <!-- </button> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+
+    <section class="about bg-light p-xl-5">
+        <div class="container">
+            <div class="row">
+                <div class="col text-sm-center p-lg-5">
+                    <h2 class="a-h2 fw-bold ">Stylish Portfolio is the perfect theme for your next project!</h2>
+                    <p class="para fs-5 fw-lighter">This theme features a flexible, UX friendly sidebar menu and stock
+                        photos from our friends at
+                        <a href="#"> Unsplash !</a>
+                    </p>
+                    <!-- <button> -->
+                    <a href="#" class="btn my-4 ">What We Offer</a>
+                    <!-- </button> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+
+    <section class="services text-sm-center p-xl-5 text-light" style="background: #1D809F;">
+        <div class="container">
+            <div class="row">
+                <div class="service-heading">
+                    <h4 class="service-h4 fs-5 text-warning">SERVICES</h4>
+                    <h2 class="service-h2 fs-1 fw-bold">What We Offer</h2>
+                </div>
+                <div class="col-3 my-4 w-25">
+                    <span class="service-icon my-4">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </span>
+                    <h4>Responsive</h4>
+                    <p>Looks great on any screen size!</p>
+                </div>
+                <div class="col-3 my-4 w-25">
+                    <span class="service-icon my-4">
+                        <i class="fa-solid fa-pen"></i>
+                    </span>
+                    <h4>Redesigned</h4>
+                    <p>Freshly redesigned for Bootstrap 5.</p>
+                </div>
+                <div class="col-3 my-4 w-25">
+                    <span class="service-icon my-4">
+                        <i class="fa-regular fa-thumbs-up"></i>
+                    </span>
+                    <h4>Favorited</h4>
+                    <p>Millions of users Start Bootstrap!</p>
+                </div>
+                <div class="col-3 my-4 w-25">
+                    <span class="service-icon my-4">
+                        <i class="fa-solid fa-question"></i>
+                    </span>
+                    <h4>Question</h4>
+                    <p>I mustache you a question...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Callout -->
+
+    <section class="callout ">
+        <div class="card text-bg-dark text-center">
+            <img src="image/bg-callout.jpg" class="card-img" alt="..." style="object-fit: cover;
+            height: 643px;">
+            <div class="card-img-overlay">
+                <h2 class="card-title  fw-bold text-dark">Welcome to your <br> next website!</h2>
+                <!-- <button> -->
+                <a href="#" class="btn my-lg-4">Download Now</a>
+                <!-- </button> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+
+    <section class="portfolio ">
+        <div class="container">
+            <div class="row g-0 gap-0">
+                <div class="portfolio-text text-center ">
+                    <h4 class="text-h4">
+                        Portfolio
+                    </h4>
+                    <h2 class="text-h2">Recent Projects</h2>
+                </div>
+                <div class="card col-6 ">
+                    <img src="image/portfolio-1.jpg" class="card-img rounded-0" alt="...">
+                    <div class="card-img-overlay text-light">
+                        <h5 class="card-title fs-6">Stationary</h5>
+                        <p class="card-text fs-5 fw-lighter">A yellow pencil with envelopes on a clean, blue backdrop!
+                        </p>
+                    </div>
+                </div>
+                <div class="card col-6">
+                    <img src="image/portfolio-2.jpg" class="card-img  rounded-0" alt="...">
+                    <div class="card-img-overlay text-light">
+                        <h5 class="card-title fs-6">Ice Cream</h5>
+                        <p class="card-text fs-5 fw-lighter">A dark blue background with a colored pencil, a clip, and a
+                            tiny ice cream
+                            cone!</p>
+                    </div>
+                </div>
+                <div class="card col-6">
+                    <img src="image/portfolio-3.jpg" class="card-img  rounded-0" alt="...">
+                    <div class="card-img-overlay text-light">
+                        <h5 class="card-title fs-6">Strawberries</h5>
+                        <p class="card-text fs-5 fw-lighter">Strawberries are such a tasty snack, especially with a
+                            little sugar on top!
+                        </p>
+                    </div>
+                </div>
+                <div class="card col-6">
+                    <img src="image/portfolio-4.jpg" class="card-img  rounded-0" alt="...">
+                    <div class="card-img-overlay text-light ">
+                        <h5 class="card-title fs-6">Workspace</h5>
+                        <p class="card-text fs-5 fw-lighter ">A yellow workspace with some scissors, pencils, and other
+                            objects.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content -->
+
+    <section class="content ">
+        <div class="col text-light text-center py-xl-5" style="background-color: #1D809F;">
+            <h2 class="content-h2 mt-5">
+                The buttons below are impossible to resist...
+            </h2>
+            <!-- <div class="row"> -->
+            <a href="#" class="btn btn-lg text-bg-light d-inline-block me-2 mt-5">Click Me</a>
+            <a class="btn btn-lg  d-inline-block ms-2 mt-5">Look at Me</a>
+            <!-- </div> -->
+        </div>
+    </section>
+
+    <!-- map -->
+    <section class="map">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13565.829880344256!2d70.87270734356697!3d31.78528006668101!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3926737a81a6067d%3A0x658d0bbd8fcb6688!2sForest%20check%20post%20Qureshi%20mor%20D.I.Khan!5e0!3m2!1sen!2s!4v1707030497783!5m2!1sen!2s"
+            width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <!-- footer -->
+
+    <footer class="footer text-center">
+        <div class="col  d-flex justify-content-center gap-2">
+            <!-- <div class="row"> -->
+                <div class="footer-icons  ">
+                    <i class="fa-brands fa-facebook"></i>
+                </div>
+                <div class="footer-icons ">
+                    <i class="fa-brands fa-twitter"></i>
+                </div>
+                <div class="footer-icons">
+                    <i class="fa-brands fa-github"></i>
+                </div>
+            <!-- </div> -->
+        </div>
+        <p class="footer-para mt-5">Copyright © Your Website 2023</p>
+
+    </footer>
+
+    <script src="bootstrap/js/bootstrap.bundle.js"></script>
+</body>
+
+</html>

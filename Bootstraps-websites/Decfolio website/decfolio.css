@@ -1,0 +1,192 @@
+.header .navbar{
+background-color: black;
+}
+
+.header .navbar{
+    --bs-navbar-color:white !important;
+    --bs-navbar-hover-color:white !important;
+}
+/* Banner */
+.banner{
+    
+    background-image: linear-gradient(to right, rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url(image/hero-bg\ \(1\).jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+}
+.banner-text{
+    top: 20%;
+    left: 15%;
+}
+.banner-text h1{
+    font-size: 80px;
+}
+/* About Me Section */
+.about-me{
+    box-shadow: 0 0 10px 0 #a6a2a2ba;
+    background-color: white;
+}
+.progress{
+    --bs-progress-bg: #cde1f8;
+    --bs-progress-height: 10px;
+}
+
+/* Services SECTION */
+.bg-shadow {
+    background-color: white;
+    box-shadow: 0 0 7px 0 #d7d7d785;;
+
+}
+.icon i{
+    border: 10px solid;
+    border-radius: 100%;
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    line-height: 57px;
+    padding: 10px;
+    transition: all.3s ease-in-out;
+}
+
+.icon i:hover,
+.social li:hover {
+    color: white;
+    background-color: blue;
+    border-color: #b8cfe7  !important;
+}
+/* Counter Section */
+.counter{
+    background-image: url(image/counters-bg.jpg);
+    height: 450px;
+    /* height: 100vh; */
+    background-size: cover;
+    background-attachment: fixed;
+}
+.counts{
+    top: 110px;
+}
+.count i{
+    border: 10px solid;
+    border-radius: 100%;
+    width: 80px;
+    height: 80px;
+    text-align: center;
+    line-height: 39px;
+    padding: 10px;
+    font-size: 25px;
+}
+/* Portfolio section */
+.portfolio{
+
+}
+.post .post-img img{
+    transition: .3s;
+    cursor: pointer;
+}
+
+ .post:hover .post-img img{
+    transform: scale(1.1);
+}
+.post-text{
+    box-shadow:0 0 10px 0 #e1d8d8cf;
+    background-color: white;
+}
+.post-text .plus i{
+    margin-left: 80px;
+    border: 5px solid;
+    border-radius: 50px;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    font-size: 27px;
+    line-height: 31px;
+}
+/* Testinominals Section */
+.testi{
+    background-image: url(image/overlay-bg.jpg);
+    height: 480px;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-top: 20px;
+}
+/* Blogs section */
+.blog a:hover{
+    color: blue !important;
+}
+.footer-img{
+    width: 35px;
+    height: 35px;
+}
+/* Contact Section */
+
+.social li{
+    border: 5px solid;
+    border-radius: 50px;
+    width: 45px;
+    height: 45px;
+    text-align: center;
+    line-height: 34px;
+    font-size: 20px;
+}
+.social li:hover a{
+    color: white !important;
+}
+.contact-box{
+    left: 130px;
+    top: 60px;
+}
+
+
+
+
+
+/* .navbar>ul>li>a:before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    background-color: #fff;
+    visibility: hidden;
+    transition: all 0.3s ease-in-out 0s;
+}
+
+.navbar-nav a:hover:before, .navbar-nav li:hover>a:before, .navbar-nav .active:before {
+    visibility: visible;
+    width: 80%;
+} */
+
+@media (max-width:472px){
+    .navbar-toggler{
+        background-color: white;
+    } 
+    .banner-text h1{
+        font-size: 40px;
+    }
+    .banner-text{
+        top: 28%;
+    }
+    
+    .counter
+    {
+        height: 165vh;
+    }
+    .contact{
+        height: 250vh !important; 
+    }
+    .contact-box{
+        left: 36px;
+        top: 45px;
+    }
+    .p-5 {
+        padding: unset !important;
+    }
+    .ps-4{
+        padding-left: unset !important;
+    }
+}

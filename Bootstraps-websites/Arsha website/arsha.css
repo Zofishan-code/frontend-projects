@@ -1,0 +1,192 @@
+* {}
+
+
+
+/* General */
+h1,
+h2,
+h3,
+h5,
+h6,
+.card-body h5,
+.price .card-body h3,
+.usericon h4 {
+    color: #37517e;
+}
+
+.section-title h2::before {
+    content: "";
+    position: absolute;
+    display: block;
+    width: 120px;
+    height: 1px;
+    background: #ddd;
+    bottom: 1px;
+    left: calc(50% - 60px);
+}
+
+.section-title h2::after {
+    content: "";
+    position: absolute;
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: #47b2e4;
+    bottom: 0;
+    left: calc(50% - 20px);
+}
+
+/* Banber */
+.banner {
+    background-color: #37517e;
+    height: 460px;
+}
+
+.banner-head {
+    font-size: 50px;
+}
+
+.banner .button i:hover,
+.why-us .accordion-button:hover {
+    color: #47b2e4;
+}
+
+/* Clients */
+.clients img {
+    filter: grayscale(1);
+    opacity: 0.8;
+    transition: all .3s ease-in-out;
+}
+
+.clients img:hover {
+    filter: grayscale(0);
+    opacity: unset;
+    transform: scale(1.1);
+}
+
+.progress {
+    --bs-progress-height: 0.6rem;
+    --bs-progress-bar-bg: #37517e;
+
+}
+
+/* Skills */
+.skills span {
+    font-size: 13px;
+}
+
+.skills .val {
+    font-size: 14px;
+    margin-top: 3px;
+}
+
+/* Services */
+.service .card,
+.team .team-card  {
+    box-shadow: 0 0 9px 0 #8080806b;
+    transition: all .3s ease-in-out;
+}
+
+.service .card:hover,
+.team .team-card:hover {
+    transform: translateY(-10px);
+}
+
+.service .card:hover h5,
+.question .accordion-item  button:hover{
+    color: #47b2e4;
+}
+
+/* Cta section */
+.cta {
+    /* background-image: url(image/cta-bg\ \(1\).jpg); */
+    height: 310px;
+    background: linear-gradient(45deg, rgba(40, 58, 90, 0.9), rgba(40, 58, 90, 0.9)), url(image/cta-bg\ \(1\).jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+/* Team Section */
+
+
+.team .team-pic img {
+    border-radius: 100%;
+    width: 50%;
+}
+
+.team .team-text .social i {
+    color: #37517e;
+    background-color: #eff2f8;
+    padding: 10px;
+    height: 36px;
+    width: 36px;
+    text-align: center;
+    border-radius: 50px;
+    transition: all .3s ease-in-out;
+
+}
+.team .team-text .social i:hover{
+    color: #47b2e4;
+}
+/* price section */
+.price .card,
+.contact .contact-info,
+.contact .contact-form{
+    
+    box-shadow: 0 0 10px 0 #b9b5b55e;
+}
+.price .card-body h3{
+    font-size: 66px;
+}
+/* Ask questions */
+.accordion-button:not(.collapsed){
+        background-color: unset;
+    box-shadow: unset;
+}
+
+/* Contact Section */
+.contact .contact-info{
+    
+}
+.contact .info i{
+    background-color: #e7f5fb;
+    color: #47b2e4;
+    font-size: 20px;
+    width: 44px;
+    height: 44px;
+    text-align: center;
+    border-radius: 50px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    
+}
+/* Join us */
+.input-group-text {
+position: absolute;
+left: 89%;
+top: 0px;
+padding: 8px 34px;
+}
+/* footer */
+.usericon a{
+    color: gray;
+    font-size: 14px;
+}
+.usericon a:hover{
+    color: #47b2e4;
+}
+.social-footer i{
+    color: white;
+    background-color: #47b2e4;
+    padding: 10px;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    border-radius: 50px;
+    font-size: 18px;
+}
+.social-footer i:hover{
+    background-color: #269dd4;
+}

@@ -1,0 +1,119 @@
+
+
+
+.banner .carousel-caption{
+    top: 20%;
+}
+.banner .carousel-caption .h1{
+font-size: 70px;
+}
+ .btn {
+    background-color: #1D809F;
+}
+.about .col .btn,
+.content .btn-lg {
+    background-color: black;
+}
+.btn
+ {
+display: block;
+color: white;
+width: fit-content;
+margin: auto;
+text-decoration: none;
+padding: 20px 30px;
+font-size: 15px;
+border-radius: 10px;
+}
+ .btn:hover,
+ .about .col .btn:hover{
+    background-color: #196d87;
+    color: white;
+}
+/* Services */
+
+.services .col-3 span{
+    background-color: white;
+    display: block;
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    margin: auto;
+    line-height: 2.8;
+    font-size: 36px;
+}
+.services .col-3 span i{
+    color: #196d87;
+}
+
+/* Callout */
+
+.card-img-overlay{
+    top: 30%;
+}
+.callout .card-title{
+    font-size: 55px;
+}
+.portfolio{
+    padding: 0 100px;
+}
+.portfolio .row> .card{
+    padding-left: unset;
+    padding-right: unset;
+}
+
+.portfolio-text{
+    padding: 60px 0;
+}
+ .card{
+    border: unset;
+    border-radius: unset;
+}
+.card-img-overlay{
+    top: 45%;
+    right: 50px;
+    left: 50px;
+    z-index: 1;
+}
+.portfolio .card{
+    transition: all .25s ease-in-out;
+}
+.portfolio .card:hover:after{
+    border: 40px solid white;
+}
+.portfolio .card:after{
+    content: "";
+    position: absolute;
+    background-color: rgb(29 128 159 / 77%);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0px solid white;
+    outline: unset;
+    transition: all .3s ease-in-out;
+  
+}
+.content{
+    margin-top: 80px;
+}
+
+.btn:hover
+{
+background-color: #d3d4d5;
+border: 1px solid black;
+}
+
+.footer{
+    padding: 65px;
+}
+.footer-icons{
+    background-color: #1D809F;
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 28px;
+    color: white;
+    line-height: 2;
+}

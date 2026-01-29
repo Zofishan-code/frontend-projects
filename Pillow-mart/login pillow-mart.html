@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Pillow-Mart</title>
+    <link rel="stylesheet" href="slick/slick.css">
+    <link rel="stylesheet" href="slick/slick-theme.css">
+    <link rel="stylesheet" href="fontawesome/css/all.css">
+    <link rel="stylesheet" href="pillow-mart.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <div class="container">
+                <div class="row">
+                    <div class="branding">
+                        <div class="menu-toggler"><i class="fa fa-bars"></i></div>
+                        <div class="logo">
+                            <img src="images/logo.png" alt="">
+                        </div>
+                    </div>
+                    <div class="menu">
+                        <ul>
+                            <li><a href="pillow-mart.html">Home</a></li>
+                            <li><a href="About-pillow-mart.html">About</a></li>
+                            <li><a href="">Product <i class="fa-solid fa-caret-down"></i></a>
+                                <div class="drop-down">
+                                    <ul>
+                                        <li><a href="product-list%20pillow-mart.html">Product list</a></li>
+                                        <li><a href="product-detail-pillow-mart.html">Product Details</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li><a href="">Pages <i class="fa-solid fa-caret-down"></i></a>
+                                <div class="drop-down">
+                                    <ul>
+                                        <li><a href="login%20pillow-mart.html">Login</a></li>
+                                        <li><a href="shoppingcart-pillowmart.html">shopping cart</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li><a href="blog-pillow-mart.html">Blog</a></li>
+                            <li><a href="contact-pillow-mart.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="searching">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Login banner -->
+        <section class="banner-color bg-pulam">
+            <div class="container">
+                <div class="row">
+                    <div class="about-content">
+                        <h2>Login</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Login form -->
+<section class="login-form">
+    <div class="container">
+        <div class="row">
+            <div class="login-content">
+                <div class="login-left">
+                    <div class="login-text">
+                        <h2>New to our Shop?</h2>
+                        <p>There are advances being made in science and 
+                            technology everyday, and a good example of this is the</p>
+                            <div class="btn-white">
+                                <a href="">CREATE AN ACCOUNT</a>
+                            </div>
+                    </div>
+                </div>
+                <div class="login-right">
+                    <h2>Welcome Back !
+                        <br>
+                        Please Sign in now</h2>
+                        <form action="">
+                            <input type="name" placeholder="Username">
+                            <input type="password" placeholder="Password">
+                            <input type="checkbox">
+                            <label for="checkbox">Remember me</label>
+                            <div class="btn-white-bg">
+                                <a href="">LOG IN</a>
+                            </div>
+                           
+                            <a href="">Forget Password?</a>
+                        </form>
+                        
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Footer section -->
+<section class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="branding">
+                <div class="logo">
+                    <img src="images/logo.png" alt="">
+                </div>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Product </a> </li>
+                    <li><a href="">Pages </a> </li>
+                    <li><a href="">Blog</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+            <div class="searching">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-google-plus-g"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- bottom footer -->
+<section class="bottom-footer bg-lightpink">
+    <div class="container">
+        <div class="row">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>Copyright ©2024 All rights reserved | This template is made with
+                        <i class="fa-regular fa-heart"></i>
+                        by <a href=""> Colorlib</a>
+                    </p>
+                </div>
+                <div class="footer-right">
+                    <a href="">Turms & Conditions </a>
+                    <a href="">FAQ</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    </div>
+
+
+    <script src="jquery.min.js"></script>
+    <script src="slick/slick.js"></script>
+    <script>
+        $(document).ready(
+            function () {
+                $(window).scroll(function () {
+                    scroll_amount = $(window).scrollTop();
+                    if (scroll_amount > 90) {
+                        $('.header').addClass('bg-white');
+                    }
+                    else {
+                        $('.header').removeClass('bg-white');
+                    }
+                });
+                $('.menu-toggler').on('click',function(){
+                        $('.header .menu').slideToggle();
+                        $(this).children('.fa').toggleClass('fa-bars fa-times');
+                      })
+
+              
+            }
+
+        );
+    </script>
+</body>
+</html>
